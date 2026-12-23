@@ -1,0 +1,4 @@
+[
+  { "name": "port", "match": "listening on port (\\d+)", "once": true, "run": "echo \"smoke test against port $MATCH_1\"" },
+  { "name": "oops", "match": "^ERROR: (.*)", "cooldown": 60, "run": "echo \"alert: $MATCH_1\"" }
+]

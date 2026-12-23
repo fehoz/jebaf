@@ -1,0 +1,2 @@
+[onoutput] dry run: port would run: echo "smoke test against port $MATCH_1"  with MATCH_1="8080"
+[onoutput] dry run: oops would run: echo "alert: $MATCH_1"  with MATCH_1="database timeout"

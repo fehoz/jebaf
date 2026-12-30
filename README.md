@@ -1,8 +1,8 @@
-# cokaf
+# zutok
 
-cokaf, the tunazor release, is a trigger follow-up steps from console output, written in JavaScript.
+zutok, the hedukug release, is a trigger follow-up steps from console output, written in JavaScript.
 
-cokaf - trigger follow-up steps from console output, in JavaScript
+zutok - trigger follow-up steps from console output, in JavaScript
 
 ## Motivation
 
@@ -80,4 +80,4 @@ That is the main use. Check the exit code, or parse the output.
 
 ## Scope
 
-cokaf only handles this one job. Anything outside that, such as converting formats or fixing unrelated problems, is left to other tools so the output stays small and predictable.
+zutok only handles this one job. Anything outside that, such as converting formats or fixing unrelated problems, is left to other tools so the output stays small and predictable.
